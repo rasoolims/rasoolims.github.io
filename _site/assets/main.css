@@ -503,3 +503,191 @@ table {
     color: #008080; }
   .highlight .il {
     color: #099; }
+
+/**
+ * ---------------------------------------------------------------------
+ * Site customizations (About page cards, publications, mobile layout)
+ * ---------------------------------------------------------------------
+ */
+html {
+  -webkit-text-size-adjust: 100%; }
+
+body {
+  background-color: #E9FFFF;
+  color: #444; }
+
+*, *::before, *::after {
+  box-sizing: border-box; }
+
+/* Header, content and footer as white cards that never exceed the screen */
+.site-header,
+.page-content,
+.site-footer {
+  width: calc(100% - 36px);
+  max-width: 830px;
+  margin: 18px auto 0;
+  background: #fff;
+  border-radius: 6px; }
+
+.site-footer {
+  margin-bottom: 18px; }
+
+.wrapper {
+  max-width: none; }
+
+.post-content, .page-content {
+  overflow-wrap: break-word;
+  word-wrap: break-word; }
+
+/* Profile block */
+.profile-top {
+  text-align: center;
+  margin-bottom: 0; }
+
+.profile-top .palestine {
+  float: right; }
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 10px 0 18px;
+  border-radius: 4px; }
+
+.profile-name {
+  color: Maroon;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 8px; }
+
+.affil {
+  color: #111;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 4px; }
+
+.cv-link, .cv-link:visited {
+  color: red; }
+
+.profile-links {
+  margin-top: 14px; }
+
+.profile-links a {
+  margin-right: 6px; }
+
+.profile-links img {
+  height: 40px;
+  width: auto; }
+
+hr {
+  border: 0;
+  border-top: 1px solid #e8e8e8;
+  margin: 24px 0; }
+
+/* Publications */
+.section-title {
+  color: #1f4fbf;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 18px; }
+
+.pub-list {
+  list-style-type: square;
+  margin-left: 20px;
+  padding: 0; }
+
+.pub-list > li {
+  margin-bottom: 18px; }
+
+.pub-list > li > p {
+  margin-bottom: 6px; }
+
+.pub-links small {
+  font-size: 14px;
+  margin-right: 4px;
+  white-space: nowrap; }
+
+.panel {
+  margin: 6px 0 10px;
+  padding: 10px 14px;
+  border-left: 4px solid #e0c4c4;
+  background: #fbf7f7;
+  border-radius: 0 4px 4px 0; }
+
+.panel[hidden] {
+  display: none; }
+
+.abstract {
+  color: #A52A2A;
+  font-size: 15px;
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  margin: 0; }
+
+pre.bibtex {
+  color: Maroon;
+  font-size: 13px;
+  line-height: 1.45;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  margin: 0; }
+
+/* Phones */
+@media screen and (max-width: 600px) {
+  body {
+    font-size: 15px; }
+
+  .site-header,
+  .page-content,
+  .site-footer {
+    width: calc(100% - 16px);
+    margin-top: 8px; }
+
+  .site-footer {
+    margin-bottom: 8px; }
+
+  .page-content {
+    padding: 18px 0; }
+
+  .site-title {
+    font-size: 20px; }
+
+  .profile-photo {
+    max-width: 100%; }
+
+  .profile-name {
+    font-size: 20px; }
+
+  .affil {
+    font-size: 14px; }
+
+  .section-title {
+    font-size: 23px; }
+
+  .pub-list {
+    margin-left: 16px; }
+
+  .abstract {
+    font-size: 14px;
+    text-align: left; }
+
+  pre.bibtex {
+    font-size: 11.5px; } }
+/* Coauthor links: muted slate color so they don't compete with paper links */
+a.coauthor,
+a.coauthor:visited {
+  color: #4a6f8a;
+  text-decoration: none;
+  border-bottom: 1px dotted #9fb6c8;
+  white-space: nowrap; }
+
+a.coauthor:hover {
+  color: #111;
+  border-bottom-color: #111;
+  text-decoration: none; }

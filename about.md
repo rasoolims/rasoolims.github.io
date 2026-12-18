@@ -5,47 +5,9 @@ permalink: /about/
 ---
 
 <div class="profile">
-<style>
-  .profile .profile-top {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    width: 100%;
-    min-height: 45px;
-  }
+<p class="profile-top"><img class="besm" width="50" height="15" src="/files/saqeb.ir-besm-emam.jpg" alt=""><img class="palestine" width="60" height="60" src="/files/will-free-palestine.png" alt="Free Palestine"></p>
 
-  .profile .profile-top .besm {
-    display: block;
-    width: 50px;
-    height: auto;
-    margin: 0 auto;
-  }
-
-  .profile .profile-top .palestine {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 45px; /* smaller than 60px */
-    height: auto;
-  }
-
-  .profile .profile-photo {
-    display: block;
-    width: 360px; /* bigger than 140px */
-    height: auto;
-    margin: 0 0 15px; /* left-aligned */
-  }
-</style>
-
-<div class="profile">
-  <p class="profile-top">
-    <img class="besm" width="50" height="15" src="/files/saqeb.ir-besm-emam.jpg" alt="">
-    <img class="palestine" width="45" height="45" src="/files/will-free-palestine.png" alt="Free Palestine">
-  </p>
-
-  <img class="profile-photo" src="/files/3.jpg" alt="Mohammad Sadegh Rasooli">
-</div>
+<img class="profile-photo" src="/files/3.jpg" alt="Mohammad Sadegh Rasooli">
 
 <p class="profile-name">Mohammad Sadegh Rasooli</p>
 <p class="affil">Staff AI Research Scientist, <a href="https://about.meta.com/realitylabs/">Meta Reality Labs</a></p>
